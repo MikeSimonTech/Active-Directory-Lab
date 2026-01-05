@@ -1,1 +1,35 @@
-# Active-Directory-Lab
+<h1>Active Directory Home Lab</h1>
+
+ ### [YouTube Demonstration](https://youtu.be/7eJexJVCqJo)
+
+<h2>Description</h2>
+<b>Hi,</b> 
+In this Lab we're going to walk through how to create a Active Directory Home Lab environment using VmWare. Configuring and running this lab will help develop your understanding of how Active Directory and Windows networking works.
+<br />
+
+
+
+
+<h2>Environments Used </h2>
+
+- <b>Windows 10</b> (21H2)
+
+<h2>Program walk-through:</h2>
+
+<p align="center">
+Launch the utility: <br/>
+<img src="https://i.imgur.com/62TgaWL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<br />
+<br />
+
+</p>
+
+<!--
+ ```diff
+- text in red
++ text in green
+! text in orange
+# text in gray
+@@ text in purple (and bold)@@
+```
+--!>
